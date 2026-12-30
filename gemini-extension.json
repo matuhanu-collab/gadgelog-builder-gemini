@@ -1,6 +1,6 @@
 {
   "name": "gadgelog-builder-gemini",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "予算と用途から自作PCの構成を提案し、CPU・マザーボード・メモリの組み合わせを確認します。",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
