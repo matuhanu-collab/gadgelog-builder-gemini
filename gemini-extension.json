@@ -1,12 +1,16 @@
 {
   "name": "gadgelog-builder-gemini",
-  "version": "1.1.0",
-  "description": "予算と用途から自作PCの構成を提案し、CPU・マザーボード・メモリの組み合わせを確認します。",
+  "version": "1.2.0",
+  "description": "手持ちのパーツを固定し、残りの購入予算から自作PCの構成と相性を調べます。",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "gadgelog-builder": {
       "httpUrl": "https://builder.gadgelog.org/mcp/",
-      "includeTools": ["search_parts", "check_build", "suggest_build"]
+      "includeTools": [
+        "search_parts",
+        "check_build",
+        "suggest_build"
+      ]
     }
   }
 }
